@@ -1,0 +1,52 @@
+# FaceSync Studio Configuration
+
+# Face Detection Settings
+face_detection:
+  min_detection_confidence: 0.7
+  min_tracking_confidence: 0.5
+  max_num_faces: 1
+
+# Landmark Extraction
+landmarks:
+  refine_landmarks: true
+  static_image_mode: false
+
+# Eye Tracking
+eye_tracking:
+  blink_threshold: 0.21
+  wink_asymmetry_threshold: 0.15
+  temporal_buffer_size: 5
+
+# Lip Tracking
+lip_tracking:
+  viseme_smoothing: 0.3
+  mouth_open_threshold: 0.02
+
+# Skeleton Processing
+skeleton:
+  smoothing_strength: 0.5
+  jitter_threshold: 0.01
+  interpolation_method: "linear"  # linear, cubic, or none
+
+# Rendering
+rendering:
+  num_workers: 4
+  preview_fps: 15
+  output_quality: 18  # CRF value for H.264 (lower = better quality)
+
+# Multi-view
+multi_view:
+  enable_blending: true
+  blend_range_degrees: 15
+
+# Full Body Processing
+full_body:
+  face_padding_ratio: 0.3
+  feather_edge_pixels: 10
+  use_feathering: true
+
+# Output
+output:
+  video_codec: "libx264"
+  audio_codec: "aac"
+  pixel_format: "yuv420p"
